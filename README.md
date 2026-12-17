@@ -4,7 +4,7 @@
 
 
 ## 👩🏻‍💻 Sobre mim
-💻Desenvolvedora Front-end cursando Análise e Desenvolvimento de Sistemas
+💻Desenvolvedora Front-end formada em Análise e Desenvolvimento de Sistemas
 
 ## 🔗Conecte-se comigo
 
